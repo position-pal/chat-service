@@ -15,7 +15,7 @@ services:
   cassandra-init:
     networks:
       - service-network
-    image: cassandra:latest@sha256:bcc54ad5b8f7002cef7be22a89bc1226d69fcb08420df47c84b34125cc96fd30
+    image: cassandra:latest@sha256:2f273c245a9252da83fae68a926036c4ed7988c69a847c7b6e73e8f802eada31
     depends_on:
       cassandra:
         condition: service_healthy
